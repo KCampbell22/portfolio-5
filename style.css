@@ -264,20 +264,35 @@ main:focus { outline: none; }
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono);
-  font-size: 16px;
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   text-decoration: none;
 }
+/* "kc" + cursor mark. Proportions follow the logo design (72px mark: 40px type,
+   14px bottom padding, 12x4 cursor), so it scales with the box. */
 .brand-mark {
   width: 36px; height: 36px;
   border-radius: 10px;
   background: var(--accent);
   color: var(--accent-ink);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
-  font-size: 13px;
+  padding-bottom: 7px;
+  box-sizing: border-box;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.brand-cursor {
+  display: inline-block;
+  width: 0.3em;
+  height: 0.1em;
+  margin: 0 0 0.05em 0.05em;
+  border-radius: 0.05em;
+  background: currentColor;
 }
 
 .desktop-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
@@ -1401,8 +1416,8 @@ html.sheet-active .mobile-cta { display: none !important; }
 
   .nav-wrap { padding-top: 12px; padding-left: 12px; padding-right: 12px; }
   .site-header { padding: 8px 8px 8px 14px; border-radius: 16px; }
-  .brand { font-size: 14px; gap: 8px; }
-  .brand-mark { width: 32px; height: 32px; border-radius: 9px; font-size: 12px; }
+  .brand { font-size: 16px; gap: 8px; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 9px; font-size: 18px; padding-bottom: 6px; }
 
   .section { padding-bottom: 80px; }
   .section-title { font-size: 32px; }
